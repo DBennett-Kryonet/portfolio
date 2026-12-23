@@ -12,7 +12,7 @@ Live site: https://kryonet.co.za *(coming soon)*
 - Experience and education
 - Contact details
   +27 65 660 5316
-  dbennett@kryoznet.co.za
+  dbennett@kryonet.co.za
 
 ## Built with
 
