@@ -11,6 +11,8 @@ Live site: https://kryonet.co.za *(coming soon)*
 - Projects: networking labs and Bash scripts
 - Experience and education
 - Contact details
+- +27 65 660 5316
+- dbennett@kryoznet.co.za
 
 ## Built with
 
